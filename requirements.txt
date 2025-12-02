@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pyjwt
+python-dotenv
+pydantic
+pytest
+pytest-asyncio
+httpx
