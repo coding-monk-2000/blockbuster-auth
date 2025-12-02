@@ -4,6 +4,7 @@ sqlalchemy
 pyjwt
 python-dotenv
 pydantic
+email-validator
 pytest
 pytest-asyncio
 httpx
